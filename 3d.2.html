@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Simulador de Elasticidad Cerebral</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+  <h1>Simulador de Elasticidad Cerebral</h1>
+  <p>Este simulador muestra cómo el casco reconstruye un mapa 3D de la elasticidad cerebral en tiempo real. Las zonas rojas indican tejido normal; el punto azul es el foco epiléptico, que corresponde a una zona con pérdida de mielina y desorganización cortical; el punto amarillo es el sensor EEG.</p>
+
+  <div id="simulador">
+    <!-- Zonas de elasticidad -->
+    <div class="zona" style="top: 100px; left: 150px;"></div>
+    <div class="zona" style="top: 300px; left: 250px;"></div>
+
+    <!-- Sensores 10-20 -->
+   <!-- Sensor Fp0: punto central entre Fp1 y Fp2 -->
+<div class="sensor" style="top: 240px; left: 290px;" data-info="Fp0: Punto medio frontopolar. Útil para estudios de simetría y actividad bilateral prefrontal."></div>
+
+<!-- Sensor Fp1: hemisferio izquierdo -->
+<div class="sensor" style="top: 280px; left: 100px;" data-info="Fp1: Mide actividad frontopolar izquierda. Asociado a atención, toma de decisiones y control emocional."></div>
+
+<!-- Sensor Fp2: hemisferio derecho -->
+<div class="sensor" style="top: 290px; left: 480px;" data-info="Fp2: Mide actividad frontopolar derecha. Relacionado con vigilancia, inhibición de respuestas y procesamiento emocional."></div>
+
+<!-- Sensor Fp3: entre Fp1 y Fpz -->
+<div class="sensor" style="top: 100px; left: 230px;" data-info="Fp3: Mide actividad prefrontal izquierda extendida. Útil en estudios de memoria de trabajo y motivación."></div>
+
+<!-- Sensor Fp4: entre Fp2 y Fpz -->
+<div class="sensor" style="top: 100px; left: 330px;" data-info="Fp4: Mide actividad prefrontal derecha extendida. Asociado a regulación emocional y toma de decisiones rápidas."></div>
+
+    <!-- Foco epiléptico -->
+    <div class="foco" style="top: 260px; left: 290px;"></div>
+  </div>
+
+  <!-- Barra de progreso -->
+  <div id="barra">
+    <div id="progreso"></div>
+  </div>
+
+  <script src="interaccion.js"></script>
+</body>
+</html>
